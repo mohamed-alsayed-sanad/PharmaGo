@@ -1,0 +1,24 @@
+{
+  "name": "ui",
+  "version": "1.0.0",
+  "description": "This project’s pages, files, and uploads as this browser tab had them at export. Anything left out is listed below.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohamed-alsayed-sanad/PharmaGo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mohamed-alsayed-sanad/PharmaGo/issues"
+  },
+  "homepage": "https://github.com/mohamed-alsayed-sanad/PharmaGo#readme",
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
